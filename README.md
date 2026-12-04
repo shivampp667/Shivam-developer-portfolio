@@ -29,6 +29,56 @@ I am a B.Tech Computer Science and Engineering (Artificial Intelligence) student
 
 ---
 
+
+## 📸 Website Screenshots
+
+### 🏠 Homepage
+
+<img src="./homepage.webp" width="100%" alt="Homepage"/>
+
+**Building digital experiences — Modern Developer Portfolio**
+
+### 💻 Portfolio Showcase
+
+<table>
+<tr>
+<td width="50%">
+<img src="./ai-projects.webp" width="100%"/>
+<b>AI & Data Science Projects</b>
+</td>
+<td width="50%">
+<img src="./web-projects.webp" width="100%"/>
+<b>Web Development Projects</b>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="./studytools.webp" width="100%"/>
+<b>StudyTools Hub</b>
+</td>
+<td width="50%">
+<img src="./about.webp" width="100%"/>
+<b>About Me & Education</b>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![Explore Website](https://img.shields.io/badge/Explore_Full_Website-9333EA?style=for-the-badge&logo=vercel)](https://shivam-developer-portfolio-one.vercel.app/)
+
+</div>
+
+---
+
+
+
+
+
+
+
+
+
 ## ✨ Key Features
 
 | Feature | Description |
