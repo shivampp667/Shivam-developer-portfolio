@@ -6,6 +6,8 @@
 
 ### Building modern websites and intelligent applications
 
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shivam-developer-portfolio-one.vercel.app/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shivampp667)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shivam-kumar-468743319/)
 [![Resume](https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge)](./resume.pdf)
