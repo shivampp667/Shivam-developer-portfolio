@@ -1,1 +1,0 @@
-Upload all files in this folder to the existing portfolio repository root. Vercel: Other preset, root ./, default build settings. StudyTools live URL not supplied; set study in config.js when available. CodeSense omitted pending contribution clarification. Resume contains contact details; review before publishing.
